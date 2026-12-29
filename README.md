@@ -86,6 +86,18 @@
   <a href="https://github.com/Niss54?tab=repositories">
     <img src="https://img.shields.io/github/stars/Niss54?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=7c3aed&labelColor=0d0d2b" alt="Stars" />
   </a>
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niss54/Niss54/main/assets/contrib-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Niss54/Niss54/main/assets/contrib-graph-light.svg">
+    <img alt="Contribution Activity 2026" src="https://raw.githubusercontent.com/Niss54/Niss54/main/assets/contrib-graph-dark.svg" width="100%">
+  </picture>
+  <br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Niss54/Niss54/main/assets/pr-issues-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Niss54/Niss54/main/assets/pr-issues-graph-light.svg">
+    <img alt="Pull Requests and Issues 2026" src="https://raw.githubusercontent.com/Niss54/Niss54/main/assets/pr-issues-graph-dark.svg" width="100%">
+  </picture>
 </div>
 
 ---

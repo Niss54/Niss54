@@ -1,0 +1,42 @@
+name: Update System Status Graphs
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-graphs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate stats SVGs
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+        run: |
+          python scripts/generate_stats.py \
+            --login Niss54 \
+            --output-dir assets \
+            --skip-pr-if-restricted
+
+      - name: Commit and push updated SVGs
+        run: |
+          if git diff --quiet assets/; then
+            echo "No changes to SVG assets."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git commit -m "chore: update system status SVG graphs"
+          git push
